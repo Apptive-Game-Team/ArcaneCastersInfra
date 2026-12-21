@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336" viewBox="0 0 1000 336" role="img" aria-labelledby="desc">
+<title id="desc">새 서버가 상태 검사를 통과하면 로비는 새 서버에 신규 경기를 배정합니다. 구버전은 DRAINING 상태에서 기존 경기만 처리하고 남은 경기가 없으면 종료합니다.</title>
+<!-- Simple Icons 13.21.0 · https://github.com/simple-icons/simple-icons/tree/13.21.0/icons -->
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path fill="#566470" d="M0 0L7 3.5L0 7Z"/></marker></defs>
+<rect width="1000" height="336" fill="white"/>
+<g font-family="Arial, Malgun Gothic, sans-serif">
+<text x="281" y="36" font-size="19" fill="#1e2b38" text-anchor="middle">새 버전 기동</text>
+<text x="571" y="36" font-size="19" fill="#1e2b38" text-anchor="middle">신규 경기 배정 전환</text>
+<text x="854" y="36" font-size="19" fill="#1e2b38" text-anchor="middle">마지막 경기 종료 후</text>
+<path d="M24 55H976 M24 187H976" stroke="#c2cad1" stroke-width="1.3"/>
+<path transform="translate(51 87) scale(2.00000)" fill="#228355" d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/>
+<text x="75" y="152" font-size="18" fill="#1e2b38" text-anchor="middle">신버전</text>
+<text x="75" y="174" font-size="16" fill="#228355" text-anchor="middle">Green</text>
+<path transform="translate(51 218) scale(2.00000)" fill="#2766a8" d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/>
+<text x="75" y="283" font-size="18" fill="#1e2b38" text-anchor="middle">구버전</text>
+<text x="75" y="305" font-size="16" fill="#2766a8" text-anchor="middle">Blue</text>
+<path transform="translate(262 72) scale(1.58333)" fill="white" stroke="#29764c" stroke-linejoin="round" stroke-width="1.25" d="M1 12A11 11 0 1 0 23 12A11 11 0 1 0 1 12M6 12L10 16L18 7"/>
+<text x="281" y="136" font-size="19" fill="#1e2b38" text-anchor="middle">상태 검사</text>
+<text x="281" y="160" font-size="16" fill="#445464" text-anchor="middle">/actuator/health → UP</text>
+<path transform="translate(552 72) scale(1.58333)" fill="white" stroke="#228355" stroke-linejoin="round" stroke-width="1.25" d="M5 6H19Q22 6 23 18Q23 22 17 16H7Q1 22 1 18Q2 6 5 6ZM5 11H10M7.5 8.5V13.5M15 12H16M18 10H19"/>
+<text x="571" y="136" font-size="19" fill="#1e2b38" text-anchor="middle">ACTIVE</text>
+<text x="571" y="160" font-size="16" fill="#445464" text-anchor="middle">신규 경기 배정</text>
+<path transform="translate(835 72) scale(1.58333)" fill="white" stroke="#228355" stroke-linejoin="round" stroke-width="1.25" d="M5 6H19Q22 6 23 18Q23 22 17 16H7Q1 22 1 18Q2 6 5 6ZM5 11H10M7.5 8.5V13.5M15 12H16M18 10H19"/>
+<text x="854" y="136" font-size="19" fill="#1e2b38" text-anchor="middle">ACTIVE</text>
+<text x="854" y="160" font-size="16" fill="#445464" text-anchor="middle">신규 경기 계속 처리</text>
+<path transform="translate(262 205) scale(1.58333)" fill="white" stroke="#2766a8" stroke-linejoin="round" stroke-width="1.25" d="M5 6H19Q22 6 23 18Q23 22 17 16H7Q1 22 1 18Q2 6 5 6ZM5 11H10M7.5 8.5V13.5M15 12H16M18 10H19"/>
+<text x="281" y="269" font-size="19" fill="#1e2b38" text-anchor="middle">ACTIVE</text>
+<text x="281" y="293" font-size="16" fill="#445464" text-anchor="middle">신규 · 기존 경기 처리</text>
+<path transform="translate(552 205) scale(1.58333)" fill="white" stroke="#2766a8" stroke-linejoin="round" stroke-width="1.25" d="M1 12A11 11 0 1 0 23 12A11 11 0 1 0 1 12M12 5V12L17 15"/>
+<text x="571" y="269" font-size="19" fill="#1e2b38" text-anchor="middle">DRAINING</text>
+<text x="571" y="293" font-size="16" fill="#445464" text-anchor="middle">기존 경기만 유지</text>
+<path transform="translate(835 205) scale(1.58333)" fill="white" stroke="#626972" stroke-linejoin="round" stroke-width="1.25" d="M1 12A11 11 0 1 0 23 12A11 11 0 1 0 1 12M8 8H16V16H8Z"/>
+<text x="854" y="269" font-size="19" fill="#1e2b38" text-anchor="middle">INACTIVE</text>
+<text x="854" y="293" font-size="16" fill="#445464" text-anchor="middle">구버전 종료</text>
+<path fill="none" stroke="#566470" stroke-width="1.8" d="M322 91H529" marker-end="url(#a)"/>
+<text x="425.5" y="79" font-size="17" fill="#1e2b38" text-anchor="middle">검사 통과</text>
+<path fill="none" stroke="#566470" stroke-width="1.8" d="M614 91H814" marker-end="url(#a)"/>
+<path fill="none" stroke="#566470" stroke-width="1.8" d="M322 224H529" marker-end="url(#a)"/>
+<text x="425.5" y="212" font-size="17" fill="#1e2b38" text-anchor="middle">신규 배정 중단</text>
+<path fill="none" stroke="#566470" stroke-width="1.8" d="M614 224H814" marker-end="url(#a)"/>
+<text x="714" y="212" font-size="17" fill="#1e2b38" text-anchor="middle">남은 경기 0개</text>
+</g></svg>
